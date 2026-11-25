@@ -9,7 +9,6 @@ return {
 			{ "<leader>p", "<cmd>RenderMarkdown buf_toggle<CR>", ft = "markdown", desc = "Toggle markdown rendering" },
 		},
 		config = function()
-			require("mini.icons").setup() -- language icons on code blocks
 			require("render-markdown").setup({
 				latex = { enabled = false }, -- no latex parser or converter installed
 				heading = {

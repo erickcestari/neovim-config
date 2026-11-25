@@ -15,8 +15,23 @@ return {
 			end,
 			desc = "Find help",
 		},
+		{
+			"<leader>ls",
+			function()
+				require("mini.extra").pickers.lsp({ scope = "document_symbol" })
+			end,
+			desc = "Symbols in file",
+		},
+		{
+			"<leader>lS",
+			function()
+				require("mini.extra").pickers.lsp({ scope = "workspace_symbol_live" })
+			end,
+			desc = "Symbols in workspace",
+		},
 	},
 	config = function()
 		require("mini.pick").setup()
+		require("mini.icons").setup() -- file and symbol-kind icons, also used by render-markdown
 	end,
 }

@@ -14,6 +14,7 @@ Minimal Neovim setup with LSP, autocompletion, and fuzzy finding.
 - **which-key.nvim** - shows available keys after a pause (e.g. after `<leader>`)
 - **render-markdown.nvim** - renders markdown in the buffer
 - **live-preview.nvim** - live markdown preview in the browser (images, scroll sync)
+- **persistence.nvim** - `nvim` with no arguments restores the last session for that directory
 - **vim-tmux-navigator** - `<C-h/j/k/l>` across nvim splits and tmux panes
 
 Theme: `colors/solarized-light-plus.lua`, a port of VS Code's Solarized Light+.
@@ -24,6 +25,8 @@ Theme: `colors/solarized-light-plus.lua`, a port of VS Code's Solarized Light+.
 |-----|--------|
 | `<leader>f` | Find files |
 | `<leader>h` | Find help |
+| `<leader>ls` | Search functions/structs in file |
+| `<leader>lS` | Search functions/structs in project |
 | `<leader>e` | Open file explorer |
 | `<leader>w` | Save |
 | `<leader>q` | Quit |
