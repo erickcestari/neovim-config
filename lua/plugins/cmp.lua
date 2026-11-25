@@ -18,6 +18,12 @@ return {
 				["<CR>"] = cmp.mapping.confirm({ select = false }),
 				["<Tab>"] = cmp.mapping.select_next_item(),
 				["<S-Tab>"] = cmp.mapping.select_prev_item(),
+				["<Up>"] = cmp.mapping(function(fallback)
+					fallback()
+				end, { "i", "s" }),
+				["<Down>"] = cmp.mapping(function(fallback)
+					fallback()
+				end, { "i", "s" }),
 			}),
 			sources = {
 				{ name = "nvim_lsp" },

@@ -1,8 +1,8 @@
--- Window navigation
-vim.keymap.set("n", "<C-h>", "<C-w>h")
-vim.keymap.set("n", "<C-j>", "<C-w>j")
-vim.keymap.set("n", "<C-k>", "<C-w>k")
-vim.keymap.set("n", "<C-l>", "<C-w>l")
+-- Ban arrow keys (Ctrl-arrow resize maps below still work)
+for _, key in ipairs({ "<Up>", "<Down>", "<Left>", "<Right>" }) do
+	vim.keymap.set({ "n", "v", "x" }, key, "<Nop>")
+	vim.keymap.set("i", key, "<Nop>")
+end
 
 -- Resize splits
 vim.keymap.set("n", "<C-Up>", ":resize +2<CR>")
@@ -24,18 +24,18 @@ vim.keymap.set("n", "N", "Nzzzv")
 vim.keymap.set("n", "<Esc>", ":noh<CR>")
 
 -- Quick split
-vim.keymap.set("n", "<leader>sv", ":vsplit<CR>")
-vim.keymap.set("n", "<leader>sh", ":split<CR>")
+vim.keymap.set("n", "<leader>sv", ":vsplit<CR>", { desc = "Split vertically" })
+vim.keymap.set("n", "<leader>sh", ":split<CR>", { desc = "Split horizontally" })
 
-vim.keymap.set("n", "<leader>L", ":Lazy<CR>")
-vim.keymap.set("n", "<leader>e", ":Oil<CR>")
-vim.keymap.set("n", "<leader>m", ":Mason<CR>")
-vim.keymap.set("n", "<leader>o", ":update<CR> :source<CR>")
-vim.keymap.set("n", "<leader>w", ":write<CR>")
-vim.keymap.set("n", "<leader>q", ":quit<CR>")
-vim.keymap.set({ "n", "v", "x" }, "<leader>y", '"+y')
-vim.keymap.set({ "n", "v", "x" }, "<leader>d", '"+d')
-vim.keymap.set("n", "<leader>lf", vim.lsp.buf.format)
+vim.keymap.set("n", "<leader>L", ":Lazy<CR>", { desc = "Plugin manager" })
+vim.keymap.set("n", "<leader>e", ":Oil<CR>", { desc = "File explorer" })
+vim.keymap.set("n", "<leader>m", ":Mason<CR>", { desc = "LSP installer" })
+vim.keymap.set("n", "<leader>o", ":update<CR> :source<CR>", { desc = "Save and source file" })
+vim.keymap.set("n", "<leader>w", ":write<CR>", { desc = "Save" })
+vim.keymap.set("n", "<leader>q", ":quit<CR>", { desc = "Quit" })
+vim.keymap.set({ "n", "v", "x" }, "<leader>y", '"+y', { desc = "Yank to clipboard" })
+vim.keymap.set({ "n", "v", "x" }, "<leader>d", '"+d', { desc = "Delete to clipboard" })
+vim.keymap.set("n", "<leader>lf", vim.lsp.buf.format, { desc = "Format buffer" })
 
 -- Terminal toggle
 local term_buf = nil
@@ -63,5 +63,5 @@ local function toggle_terminal()
 	vim.cmd("startinsert")
 end
 
-vim.keymap.set("n", "<leader>t", toggle_terminal)
+vim.keymap.set("n", "<leader>t", toggle_terminal, { desc = "Toggle terminal" })
 vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]])

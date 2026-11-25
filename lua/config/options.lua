@@ -5,9 +5,11 @@ vim.opt.shiftwidth = 4
 vim.opt.expandtab = true
 vim.opt.signcolumn = "yes"
 vim.opt.winborder = "rounded"
+vim.opt.cmdheight = 0 -- cmdline and messages take over the statusline row instead of reserving their own
 vim.opt.swapfile = false
 
 vim.g.mapleader = " "
 vim.g.netrw_banner = 0
 
-vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
+vim.cmd.colorscheme("solarized-light-plus")
+vim.opt.fillchars:append({ diff = "╱" }) -- VS Code-like hatching on diff filler lines

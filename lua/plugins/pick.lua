@@ -6,12 +6,14 @@ return {
 			function()
 				require("mini.pick").builtin.files()
 			end,
+			desc = "Find files",
 		},
 		{
 			"<leader>h",
 			function()
 				require("mini.pick").builtin.help()
 			end,
+			desc = "Find help",
 		},
 	},
 	config = function()
