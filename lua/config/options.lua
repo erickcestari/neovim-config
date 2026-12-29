@@ -11,5 +11,6 @@ vim.opt.swapfile = false
 vim.g.mapleader = " "
 vim.g.netrw_banner = 0
 
-vim.cmd.colorscheme("solarized-light-plus")
+vim.cmd.colorscheme("cestari-dark")
+vim.opt.guicursor:append("a:Cursor") -- without a group the terminal picks the cursor color, not the theme
 vim.opt.fillchars:append({ diff = "╱" }) -- VS Code-like hatching on diff filler lines

@@ -15,9 +15,12 @@ Minimal Neovim setup with LSP, autocompletion, and fuzzy finding.
 - **render-markdown.nvim** - renders markdown in the buffer
 - **live-preview.nvim** - live markdown preview in the browser (images, scroll sync)
 - **persistence.nvim** - `nvim` with no arguments restores the last session for that directory
+- **indent-blankline.nvim** + **mini.indentscope** + **guess-indent.nvim** - VS Code-style indent guides (active block highlighted), spaced by each file's detected indent width
 - **vim-tmux-navigator** - `<C-h/j/k/l>` across nvim splits and tmux panes
 
-Theme: `colors/solarized-light-plus.lua`, a port of VS Code's Solarized Light+.
+Theme: `colors/cestari-dark.lua`, a port of my VS Code theme Cestari Dark. `colors/solarized-light-plus.lua`, a port of VS Code's Solarized Light+, is still there: `:colorscheme solarized-light-plus`.
+
+In Alacritty, Neovim switches the window to VS Code's font size and line height while it runs (`lua/config/alacritty.lua`).
 
 ## Keymaps
 

@@ -179,6 +179,8 @@ local groups = {
 	CmpItemAbbrMatch = { fg = c.yellow, bold = true }, -- list.highlightForeground
 	CmpItemAbbrMatchFuzzy = { link = "CmpItemAbbrMatch" },
 	MiniPickMatchCurrent = { fg = c.list_sel_fg, bg = c.list_sel },
+	IblIndent = { fg = "#bdbdbd" }, -- a notch darker than VS Code's editorIndentGuide.background1 (#d3d3d3)
+	MiniIndentscopeSymbol = { fg = "#939393" }, -- editorIndentGuide.activeBackground1
 	GitSignsAdd = { fg = "#48985d" }, -- editorGutter.*Background (VS Code defaults)
 	GitSignsChange = { fg = "#2090d3" },
 	GitSignsDelete = { fg = "#e51400" },
